@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "371346699120",
+    "project_id": "apps-pedicare",
+    "storage_bucket": "apps-pedicare.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:371346699120:android:ab37ed1c329f4746df15b5",
+        "android_client_info": {
+          "package_name": "com.example.apps_pedicare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnPFsSfHlYgC44rDwG3_sP-c6d3sgTDe8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
